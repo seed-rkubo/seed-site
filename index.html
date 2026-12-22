@@ -515,14 +515,14 @@ a.biz-item .go{right:0}
 .photo .ph i:nth-of-type(4){right:10px;bottom:10px;border-right-width:2px;border-bottom-width:2px}
 .photo figcaption{display:flex;gap:8px;align-items:baseline;margin-top:8px;font-size:13px;color:var(--ink-sub)}
 .photo figcaption .mono{font-size:11px;color:var(--accent)}
-.dark .photo .ph{border-color:#5F80B2;background:#21436F}
-.dark .photo .ph::before{background:repeating-linear-gradient(45deg,#3A5F95 0 1px,transparent 1px 9px)}
-.dark .photo .ph .slot b,.dark .photo .ph .slot span{background:#21436F}
-.dark .photo .ph .slot span{color:#C3D0E3}
-.dark .photo .ph .slot b{color:var(--hi);border-color:var(--hi)}
-.dark .photo .ph i{border-color:var(--hi)}
-.dark .photo figcaption{color:var(--term-sub)}
-.dark .photo figcaption .mono{color:var(--hi)}
+.dark .photo .ph{border-color:var(--ink);background:var(--surface)}
+.dark .photo .ph::before{background:repeating-linear-gradient(45deg,#DCE4F0 0 1px,transparent 1px 9px)}
+.dark .photo .ph .slot b,.dark .photo .ph .slot span{background:var(--surface)}
+.dark .photo .ph .slot span{color:var(--ink-sub)}
+.dark .photo .ph .slot b{color:var(--accent);border-color:var(--accent)}
+.dark .photo .ph i{border-color:var(--ink)}
+.dark .photo figcaption{color:var(--ink-sub)}
+.dark .photo figcaption .mono{color:var(--accent)}
 
 
 /* 章：小さな章名ラベルは出さない */
@@ -534,14 +534,14 @@ a.biz-item .go{right:0}
 /* 章の見出し：上に英字ラベル */
 h2[data-en]{font-size:clamp(26px,2.4vw,32px);line-height:1.45;letter-spacing:.03em}
 h2[data-en]::before{content:attr(data-en);display:block;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.22em;line-height:1;color:var(--accent);margin-bottom:8px}
-.dark h2[data-en]::before{color:var(--hi)}
+.dark h2[data-en]::before{color:var(--accent)}
 h2[data-en] .nw .mono{margin-left:.45em}
 @media (max-width:960px){h2[data-en]{font-size:24px;letter-spacing:.02em}h2[data-en]::before{font-size:11px;margin-bottom:8px}}
 
 /* 全体の動き（JSが動くときだけ） */
 .fx .sec[data-no] > .fx-line{position:absolute;left:40px;right:40px;top:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.6,0,.2,1)}
 .fx .sec[data-no].in > .fx-line{transform:scaleX(1)}
-.dark .fx-line{background:var(--hi)!important}
+.dark .fx-line{background:var(--accent)!important}
 .fx .rv .st{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1),color .2s,border-color .2s,background .2s}
 .fx .rv.on .st{opacity:1;transform:none}
 header::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0) * 100%);background:var(--accent);pointer-events:none}

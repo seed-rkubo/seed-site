@@ -594,18 +594,18 @@ header nav a.is-current::after{content:"";position:absolute;left:0;right:0;botto
 .route .mono{font-size:11px;color:var(--accent);display:block}
 
 /* 濃紺の章（下層） */
-.dark{background:var(--term);color:#E6ECF5;border-top:0}
-.dark .side .v{color:#E6ECF5}
-.dark .side .no{color:var(--hi)}
-.dark .sec-lead{color:#C9D6E8}
-.dark .route div{border-top-color:#5A7BAA}
-.dark .route .mono{color:var(--hi)}
-.dark .route p{color:#DCE5F1}
+.dark{background:var(--accent-t);color:var(--ink);border-top:1px solid var(--line)}
+.dark .side .v{color:var(--ink)}
+.dark .side .no{color:var(--accent)}
+.dark .sec-lead{color:var(--ink-sub)}
+.dark .route div{border-top-color:var(--line)}
+.dark .route .mono{color:var(--accent)}
+.dark .route p{color:var(--ink-sub)}
 .body-aside .contact{padding:32px 24px}
 .body-aside .contact .bigtel{font-size:24px;white-space:nowrap}
 .body-aside .contact .btn{white-space:nowrap;font-size:14px;padding:16px 16px}
-.dark .side .path,.dark .sec-lead{color:var(--term-sub)}
-.dark h2{color:#fff}
+.dark .side .path,.dark .sec-lead{color:var(--ink-sub)}
+.dark h2{color:var(--ink)}
 .dark .term{grid-column:auto}
 .dark-grid{grid-column:2/13;display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start}
 
@@ -658,9 +658,9 @@ header nav a.is-current::after{content:"";position:absolute;left:0;right:0;botto
 .ach-group li{counter-increment:a;display:grid;grid-template-columns:56px 1fr;padding:16px 0;border-bottom:1px dashed var(--line);font-size:16px;font-weight:700}
 .ach-group li:last-child{border-bottom:0}
 .ach-group li::before{content:counter(a,decimal-leading-zero);font-family:var(--mono);font-weight:400;font-size:12px;color:var(--accent);padding-top:0px}
-.tech-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #5F80B2;border-left:1px solid #5F80B2}
-.tech-grid span{font-family:var(--mono);font-size:15px;padding:16px 16px;border-right:1px solid #5F80B2;border-bottom:1px solid #5F80B2;transition:background .2s,color .2s}
-.tech-grid span small{display:block;font-size:10px;color:var(--term-sub);letter-spacing:.08em;margin-top:0px}
+.tech-grid{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--line);background:var(--surface)}
+.tech-grid span{font-family:var(--mono);font-size:15px;padding:16px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .2s,color .2s}
+.tech-grid span small{display:block;font-size:10px;color:var(--ink-sub);letter-spacing:.08em;margin-top:0px}
 .tech-grid span:hover{background:var(--accent);color:#fff}
 .tech-grid span:hover small{color:#BFD6F7}
 
@@ -669,8 +669,8 @@ header nav a.is-current::after{content:"";position:absolute;left:0;right:0;botto
 .jobs dd li{position:relative;padding-left:16px}
 .jobs dd li::before{content:"-";position:absolute;left:0;font-family:var(--mono);color:var(--accent)}
 .salary{font-family:var(--mono);font-size:22px;font-weight:700;color:var(--accent)}
-.msg-box{border:1px solid #5F80B2;padding:32px;background:#21436F}
-.msg-box p{font-size:15px;line-height:2;color:#E6ECF5}
+.msg-box{border:1px solid var(--ink);padding:32px;background:var(--surface)}
+.msg-box p{font-size:15px;line-height:2;color:var(--ink)}
 .msg-box p+p{margin-top:16px}
 
 /* contact */
@@ -819,14 +819,14 @@ header nav a.is-current::after{content:"";position:absolute;left:0;right:0;botto
 .photo .ph i:nth-of-type(4){right:10px;bottom:10px;border-right-width:2px;border-bottom-width:2px}
 .photo figcaption{display:flex;gap:8px;align-items:baseline;margin-top:8px;font-size:13px;color:var(--ink-sub)}
 .photo figcaption .mono{font-size:11px;color:var(--accent)}
-.dark .photo .ph{border-color:#5F80B2;background:#21436F}
-.dark .photo .ph::before{background:repeating-linear-gradient(45deg,#3A5F95 0 1px,transparent 1px 9px)}
-.dark .photo .ph .slot b,.dark .photo .ph .slot span{background:#21436F}
-.dark .photo .ph .slot span{color:#C3D0E3}
-.dark .photo .ph .slot b{color:var(--hi);border-color:var(--hi)}
-.dark .photo .ph i{border-color:var(--hi)}
-.dark .photo figcaption{color:var(--term-sub)}
-.dark .photo figcaption .mono{color:var(--hi)}
+.dark .photo .ph{border-color:var(--ink);background:var(--surface)}
+.dark .photo .ph::before{background:repeating-linear-gradient(45deg,#DCE4F0 0 1px,transparent 1px 9px)}
+.dark .photo .ph .slot b,.dark .photo .ph .slot span{background:var(--surface)}
+.dark .photo .ph .slot span{color:var(--ink-sub)}
+.dark .photo .ph .slot b{color:var(--accent);border-color:var(--accent)}
+.dark .photo .ph i{border-color:var(--ink)}
+.dark .photo figcaption{color:var(--ink-sub)}
+.dark .photo figcaption .mono{color:var(--accent)}
 
 /* 代表あいさつ */
 .ceo{grid-column:2/13;display:grid;grid-template-columns:4fr 1fr 7fr;align-items:start}
@@ -868,14 +868,14 @@ header nav a.is-current::after{content:"";position:absolute;left:0;right:0;botto
 /* 章の見出し：上に英字ラベル */
 h2[data-en]{font-size:clamp(26px,2.4vw,32px);line-height:1.45;letter-spacing:.03em}
 h2[data-en]::before{content:attr(data-en);display:block;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.22em;line-height:1;color:var(--accent);margin-bottom:8px}
-.dark h2[data-en]::before{color:var(--hi)}
+.dark h2[data-en]::before{color:var(--accent)}
 h2[data-en] .nw .mono{margin-left:.45em}
 @media (max-width:960px){h2[data-en]{font-size:24px;letter-spacing:.02em}h2[data-en]::before{font-size:11px;margin-bottom:8px}}
 
 /* 全体の動き（JSが動くときだけ） */
 .fx .sec[data-no] > .fx-line{position:absolute;left:40px;right:40px;top:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.6,0,.2,1)}
 .fx .sec[data-no].in > .fx-line{transform:scaleX(1)}
-.dark .fx-line{background:var(--hi)!important}
+.dark .fx-line{background:var(--accent)!important}
 .fx .rv .st{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1),color .2s,border-color .2s,background .2s}
 .fx .rv.on .st{opacity:1;transform:none}
 header::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0) * 100%);background:var(--accent);pointer-events:none}
