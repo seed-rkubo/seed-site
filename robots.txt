@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://seed-rkubo.github.io/seed-site/sitemap.xml

@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script>try{if(sessionStorage.getItem('seed-pt')==='1'&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-arrive')}catch(e){}</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>有限会社シード｜兵庫県明石市のシステム開発・保守</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="兵庫県明石市のソフトウェア開発会社、有限会社シード。1987年の創業以来、アセンブラの組込み制御からReactのWebシステムまで、システムの設計・開発・保守を一貫して担当しています。">
+<link rel="canonical" href="https://seed-rkubo.github.io/seed-site/">
+<meta property="og:site_name" content="有限会社シード">
+<meta property="og:type" content="website">
+<meta property="og:title" content="有限会社シード｜兵庫県明石市のシステム開発・保守">
+<meta property="og:description" content="兵庫県明石市のソフトウェア開発会社、有限会社シード。1987年の創業以来、アセンブラの組込み制御からReactのWebシステムまで、システムの設計・開発・保守を一貫して担当しています。">
+<meta property="og:url" content="https://seed-rkubo.github.io/seed-site/">
+<meta property="og:image" content="https://seed-rkubo.github.io/seed-site/assets/ogp.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0249AC">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "有限会社シード", "alternateName": "SEED", "url": "https://seed-rkubo.github.io/seed-site/", "logo": "https://seed-rkubo.github.io/seed-site/assets/apple-touch-icon.png", "image": "https://seed-rkubo.github.io/seed-site/assets/ogp.png", "description": "兵庫県明石市のソフトウェア開発会社、有限会社シード。1987年の創業以来、アセンブラの組込み制御からReactのWebシステムまで、システムの設計・開発・保守を一貫して担当しています。", "telephone": "+81-78-934-4744", "faxNumber": "+81-78-934-4743", "foundingDate": "1987-11-06", "address": {"@type": "PostalAddress", "postalCode": "674-0058", "addressCountry": "JP", "addressRegion": "兵庫県", "addressLocality": "明石市", "streetAddress": "大久保町駅前1-5-6 アルファⅡ大久保3F"}, "openingHoursSpecification": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "18:00"}}</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/zen-kaku-gothic-new@5/900.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/biz-udpgothic@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/biz-udpgothic@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/700.css">
+<style>
+:root{
+  --bg:#F4F6FA; --surface:#FFFFFF; --ink:#0F1B2D; --ink-sub:#4B596E;
+  --line:#D8DFEA; --accent:#0249AC; --accent-d:#01367F; --accent-t:#E6EEF9; --term:#2A4F83; --term-sub:#C3D0E3; --term-line:#4E70A2; --hi:#7FB0F5;
+  --serif:"Zen Kaku Gothic New",sans-serif; --sans:"BIZ UDPGothic",sans-serif; --mono:"JetBrains Mono",monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:16px;line-height:1.85;letter-spacing:.02em;color:var(--ink);background:var(--bg);overflow-x:clip}
+a{color:inherit;text-decoration:none;transition:color .2s,opacity .2s}
+ul{list-style:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+.mono{font-family:var(--mono)}
+.cm{font-family:var(--mono);font-size:12px;color:var(--ink-sub)}
+.cm::before{content:"// ";color:var(--accent)}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:20;background:rgba(244,246,250,.94);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;gap:40px;height:68px}
+.hd nav{margin-left:auto}
+.logo{display:flex;align-items:center;gap:16px}
+.logo-img{display:block;height:30px;width:auto}
+nav ul{display:flex;gap:32px;font-size:14px}
+nav a{display:flex;gap:8px;align-items:baseline}
+nav a span{font-family:var(--mono);font-size:11px;color:var(--ink-sub)}
+nav a:hover{color:var(--accent)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:48px 0 72px;overflow:clip}
+.hero::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;opacity:.45;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#000 55%,#000 100%);mask-image:linear-gradient(90deg,transparent 0%,#000 55%,#000 100%)}
+.hero .grid{position:relative}
+.hero .copy{grid-column:1/7;padding-top:0}
+p{text-wrap:pretty}
+.lead .co{font-weight:700;color:var(--ink);letter-spacing:.04em;text-shadow:2px 2px 0 rgba(2,73,172,.22)}
+.eyebrow{display:flex;gap:16px;align-items:center;font-family:var(--mono);font-size:12px;color:var(--ink-sub);margin-bottom:32px}
+.eyebrow i{width:40px;height:1px;background:var(--ink)}
+.eyebrow b{color:var(--accent);font-weight:400}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(34px,4.3vw,58px);line-height:1.42;letter-spacing:.03em}
+h1 em{font-style:normal;color:var(--accent)}
+h1 .ln{display:block;overflow:hidden}
+h1 .ln span{display:block;white-space:nowrap}
+.lead{margin-top:40px;max-width:560px}
+#cs-new,#cs-legacy{scroll-margin-top:96px}
+.lead-sub{margin-top:16px;font-size:14px;color:var(--ink-sub)}
+.btn{display:inline-flex;align-items:center;gap:16px;background:var(--accent);color:#fff;padding:16px 24px;font-weight:700;font-size:15px;transition:background .2s}
+.btn .mono{font-size:12px;opacity:.7}
+.btn:hover{background:var(--accent-d)}
+
+/* strata = 主役 */
+.strata{grid-column:7/13;align-self:center;background:var(--surface);border:1px solid var(--ink);position:relative}
+.strata::after{content:"";position:absolute;left:10px;top:10px;right:-10px;bottom:-10px;border:1px solid var(--ink);z-index:-1;background:repeating-linear-gradient(45deg,#BFD0EA 0 1px,transparent 1px 7px)}
+.st-bar{display:flex;align-items:center;gap:8px;border-bottom:1px solid var(--ink);padding:8px 16px;font-family:var(--mono);font-size:12px;color:#fff;background:var(--accent)}
+.st-bar .t{color:#BFD6F7}
+.st-bar .dots{display:flex;gap:8px}
+.st-bar .dots i{width:9px;height:9px;border:1.5px solid #fff;border-radius:50%}
+.st-bar .t{margin-left:auto}
+.layer{display:grid;grid-template-columns:160px 1fr;border-bottom:1px solid var(--line);position:relative}
+.layer:last-of-type{border-bottom:1px solid var(--ink)}
+.layer .lbl{padding:16px 16px 16px 16px;border-right:1px solid var(--line)}
+.layer .lbl b{display:block;font-family:var(--serif);font-size:16px;line-height:1.5}
+.layer .lbl span{font-family:var(--mono);font-size:11px;color:var(--ink-sub)}
+.layer .code{padding:16px 16px;font-family:var(--mono);font-size:13px;line-height:1.75;white-space:pre;overflow:hidden;color:var(--ink)}
+.code .k{color:var(--accent)}
+.code .c{color:#8A97AD}
+.code .s{color:#4D6B3C}
+.layer.now{background:linear-gradient(90deg,rgba(2,73,172,.07),transparent 60%)}
+.layer.now::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--accent)}
+.caret{display:inline-block;width:8px;height:15px;background:var(--accent);vertical-align:-2px;margin-left:0px;animation:blink 1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.st-foot small{font-size:12px;color:var(--ink-sub)}
+.st-body{display:grid;grid-template-columns:64px 1fr}
+.gutter{position:relative;border-right:1px solid var(--line);background:var(--bg);margin:24px 0 16px}
+.g-rail{position:absolute;right:14px;top:0;bottom:0;width:2px;background:var(--line)}
+.g-rail i{position:absolute;left:0;bottom:0;width:100%;height:0;background:var(--accent)}
+.g-rail::after{content:"";position:absolute;top:-7px;left:-4px;border:5px solid transparent;border-bottom:7px solid var(--line);border-top:0}
+.tk{position:absolute;left:0;right:0;padding-left:8px;transform:translateY(50%);font-family:var(--mono);font-size:11px;color:var(--ink-sub);transition:color .3s;line-height:1}
+.tk::after{content:"";position:absolute;right:10px;top:50%;box-sizing:border-box;width:10px;height:10px;margin-top:-8px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:background .3s,border-color .3s}
+.tk.on{color:var(--accent);font-weight:700}
+.tk.on::after{background:var(--accent);border-color:var(--accent)}
+.st-layers{min-width:0}
+.st-layers .layer:last-child{border-bottom:0}
+.st-foot{display:flex;justify-content:space-between;align-items:baseline;padding:8px 16px;border-top:1px solid var(--ink);font-family:var(--mono);font-size:12px;color:var(--ink-sub)}
+.st-foot .yrs b{font-size:20px;color:var(--accent);margin-right:8px}
+.st-bar{position:relative}
+.st-bar .t b{color:#fff;font-weight:700;font-size:13px;margin-left:8px;display:inline-block;min-width:4ch}
+.st-prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;background:rgba(255,255,255,.18)}
+.st-prog i{display:block;height:100%;width:0;background:#fff}
+
+/* ticker */
+.ticker{background:var(--accent);color:#fff;overflow:hidden;white-space:nowrap}
+.ticker-in{display:inline-flex;animation:tick 40s linear infinite}
+.ticker span{font-family:var(--mono);font-size:13px;padding:8px 32px;border-right:1px solid rgba(255,255,255,.22)}
+.ticker span b{color:#BFD6F7;font-weight:400;margin-right:8px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{border-top:1px solid var(--line)}
+.sec{padding-block:72px}
+.side{grid-column:1/2;display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.side .no{font-family:var(--mono);font-size:20px;font-weight:700;line-height:1;color:var(--accent)}
+.side .v{writing-mode:vertical-rl;font-family:var(--serif);font-weight:900;font-size:22px;letter-spacing:.2em}
+.side .path{writing-mode:vertical-rl;font-family:var(--mono);font-size:12px;color:var(--ink-sub);letter-spacing:.05em}
+.nw{display:inline-block}
+h2{font-family:var(--serif);font-weight:900;font-size:clamp(26px,2.8vw,34px);line-height:1.55;letter-spacing:.04em}
+.sec-lead{margin-top:16px;color:var(--ink-sub);font-size:14px;max-width:520px}
+
+/* 01 consult table */
+.consult .body{grid-column:2/13}
+.consult-head{margin-bottom:24px}
+/* 相談の一覧：区分ごとのまとまり */
+.cs{display:grid;gap:40px}
+.cs-row{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr)}
+.cs-group{display:grid;grid-template-columns:220px minmax(0,1fr);border:1px solid var(--ink);background:var(--surface);position:relative}
+.cs-group::after{content:"";position:absolute;left:10px;top:10px;right:-10px;bottom:-10px;border:1px solid var(--ink);z-index:-1;background:repeating-linear-gradient(45deg,#BFD0EA 0 1px,transparent 1px 7px)}
+.cs-cat{background:var(--accent-t);border-right:1px solid var(--line);padding:24px 24px}
+.cs-cat b{display:block;font-family:var(--serif);font-size:20px;line-height:1.4}
+.cs-cat small{display:block;font-size:12px;color:var(--ink-sub);margin-top:8px}
+.cs-row{border-top:1px solid var(--line);transition:background .2s}
+.cs-row:first-child{border-top:0}
+.cs-row:hover{background:#F7F9FD}
+.cs-row p{padding:24px 24px;font-size:15px;line-height:1.8;margin:0}
+.cs-row .q{font-family:var(--serif);font-weight:700;font-size:18px;line-height:1.7;color:var(--ink)}
+.cs-row .a{color:var(--ink);align-self:center}
+.cs-row .q b{font-weight:900;color:var(--accent);background:linear-gradient(transparent 64%,rgba(2,73,172,.14) 64%)}
+.cs-row .arr{display:flex;align-items:center;justify-content:center;padding-top:0;font-family:var(--mono);color:var(--accent);font-size:16px;line-height:1}
+.cs-row .a{border-left:1px dashed var(--line)}
+
+/* 02 terminal */
+.dark .stack-note{border-top:1px solid rgba(255,255,255,.4)}
+.dark .stack-note div{border-top:0;border-bottom:1px solid rgba(255,255,255,.2);padding:16px 0}
+.term{grid-column:6/13;border:1px solid var(--term-line);background:#21436F;font-family:var(--mono);font-size:14px;line-height:1.9}
+.term-bar{display:flex;gap:8px;align-items:center;padding:8px 16px;border-bottom:1px solid var(--term-line);font-size:12px;color:var(--term-sub)}
+.term-bar i{width:10px;height:10px;border-radius:50%;background:#5B7DB0}
+.term-bar span{margin-left:auto}
+.term-body{padding:24px 24px 24px;min-height:360px}
+.term-body .p{color:var(--hi)}
+.term-body .key{display:inline-block;width:120px;color:var(--term-sub)}
+.term-body .line{white-space:pre-wrap}
+.term-body .ok{color:#7FD1A8}
+.term .caret{background:var(--hi)}
+.stack-note{margin-top:40px;display:grid;gap:16px}
+.stack-note div{display:grid;grid-template-columns:96px 1fr;gap:16px;font-size:14px;border-top:1px solid var(--term-line);padding-top:16px}
+.stack-note dt{font-family:var(--mono);font-size:12px;color:var(--hi)}
+
+/* 03 works */
+.works .head{grid-column:2/13}
+.field{display:flex;gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);position:relative}
+.field:first-child{border-top:1px solid var(--ink)}
+.field b{font-family:var(--serif);font-weight:900;font-size:17px}
+.field svg{width:54px;height:30px;flex:none}
+.field svg *{fill:none;stroke:var(--accent);stroke-width:1.5}
+.works .fields{margin-top:24px}
+.textlink{display:inline-flex;gap:8px;margin-top:24px;font-size:14px;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.textlink:hover{color:var(--accent);border-color:var(--accent)}
+
+/* 04 biz */
+
+/* 実績：お客様別の表 */
+.pj-head>span{padding:16px 24px}
+.pj-head>span:first-child{border-right:1px solid #2A3F63}
+/* 事業内容：カード */
+.biz-grid{gap:16px;border-top:0!important}
+a.biz-item{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--ink)!important;border-top:4px solid var(--ink)!important;padding:24px 24px 24px!important;text-decoration:none;color:inherit;transition:border-color .2s,background .2s}
+@media (hover:hover){a.biz-item:hover{border-top-color:var(--accent)!important}
+a.biz-item:hover h3{color:var(--accent)}}
+/* SES */
+.ses{background:var(--accent-t);border-top:1px solid var(--line)}
+.ses .sec{padding-block:56px}
+.ses-main{grid-column:2/13}
+.ses-lead{margin-top:24px;font-size:16px;max-width:620px}
+.ses-grid{grid-template-columns:repeat(3,1fr);margin-top:40px}
+.biz .body{grid-column:2/13}
+.h2link{display:inline-flex;gap:16px;align-items:baseline;color:inherit;text-decoration:none;transition:color .2s}
+.h2link .mono{font-size:.7em;color:var(--accent);transition:transform .2s}
+.h2link:hover{color:var(--accent)}
+.h2link:hover .mono{transform:translateX(4px)}
+.biz .textlink,.co .textlink{margin-top:32px}
+.biz-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:48px;border-top:1px solid var(--ink)}
+.biz-item{padding:24px 24px 32px 0;border-right:1px solid var(--line);position:relative}
+.biz-item+.biz-item{padding-left:24px}
+.biz-item:last-child{border-right:0}
+.biz-item h3{font-family:var(--serif);font-weight:900;font-size:22px;line-height:1.45;margin:0 0 16px}
+.biz-item p{font-size:14px;line-height:1.8;color:var(--ink-sub);margin:0 0 16px;text-wrap:wrap}
+.biz-item .go{margin-top:auto;color:var(--accent);font-size:14px;transition:transform .2s}
+@media (hover:hover){a.biz-item:hover .go{transform:translateX(4px)}}
+
+/* 05 company */
+.co .info{grid-column:2/8}
+.co .contact{grid-column:9/13}
+dl{margin-top:24px;border-top:1px solid var(--ink)}
+dl div{display:grid;grid-template-columns:120px 1fr;padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+dt{color:var(--ink-sub)}
+.contact{border:1px solid var(--ink);background:var(--surface);align-self:start;position:relative}
+.contact::after{content:"";position:absolute;left:10px;top:10px;right:-10px;bottom:-10px;border:1px solid var(--ink);z-index:-1;background:repeating-linear-gradient(45deg,#BFD0EA 0 1px,transparent 1px 7px)}
+.contact .c-bar{display:flex;align-items:center;gap:16px;padding:8px 16px;background:var(--accent);color:#fff;font-family:var(--mono);font-size:12px;letter-spacing:.06em}
+.contact .c-bar .dots{display:flex;gap:8px}.contact .c-bar .dots i{width:8px;height:8px;border:1px solid #fff;border-radius:50%}
+.contact .c-in{padding:32px 32px 32px}
+.contact h3{font-family:var(--serif);font-weight:900;font-size:22px;line-height:1.6}
+.contact p{font-size:14px;color:var(--ink-sub);margin-top:8px}
+.contact .c-row{display:grid;grid-template-columns:52px 1fr;gap:8px;border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+.contact .c-l{font-family:var(--mono);font-size:11px;color:var(--accent);letter-spacing:.06em;padding-top:8px}
+.contact .bigtel{display:block;font-family:var(--mono);font-weight:700;font-size:28px;line-height:1.3}
+.contact .fax{display:block;font-family:var(--mono);font-size:12px;color:var(--ink-sub);margin-top:8px}
+.contact .btn{display:flex;justify-content:space-between;background:var(--accent)}
+.contact .btn:hover{background:var(--accent-d)}
+.contact .sub{display:block;margin-top:16px;font-size:14px;text-align:center}
+
+/* footer */
+.ft2{background:var(--term);color:#E6ECF5;padding:48px 0 24px;overflow:hidden}
+.ft2 a{color:inherit;text-decoration:none}
+.ft-top{display:grid;grid-template-columns:4fr 5fr 3fr;gap:40px;align-items:start}
+.ft-name{margin-top:0;font-family:var(--serif);font-weight:900;font-size:20px;letter-spacing:.04em}
+.ft-addr{margin-top:8px;font-size:14px;line-height:1.8;color:var(--term-sub)}
+.ft-tel{margin-top:16px;font-family:var(--mono);font-size:14px;line-height:1.9}
+.ft-tel span{display:inline-block;width:40px;font-size:11px;color:var(--hi)}
+.ft-tel a:hover{color:var(--hi)}
+.ft-h{font-family:var(--mono);font-size:11px;color:var(--hi);letter-spacing:.08em;margin-bottom:16px}
+.ft-h::before{content:"// "}
+.ft-nav ul{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;margin:0;padding:0;list-style:none;border-top:1px solid var(--term-line)}
+.ft-nav li a{writing-mode:horizontal-tb}
+.ft-nav li{border-bottom:1px solid var(--term-line);margin:0}
+.ft-nav a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:8px 0;font-size:13px;transition:color .2s}
+.ft-nav a span{font-family:var(--mono);font-size:11px;color:var(--term-sub);transition:color .2s}
+.ft-nav b{font-weight:700}
+.ft-nav a:hover,.ft-nav a:hover span{color:var(--hi)}
+.ft-form{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 16px;border:1px solid #E6ECF5;font-weight:700;font-size:15px;transition:background .2s,color .2s}
+.ft-form span{font-family:var(--mono)}
+.ft-form:hover{background:#E6ECF5;color:var(--term)}
+.ft-hrs{margin-top:16px;font-size:12px;color:var(--term-sub)}
+.colophon{margin-top:32px;padding-top:16px;border-top:1px solid var(--term-line);font-size:12px;color:var(--term-sub);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono)}
+.ft-top-link:hover{color:var(--hi)}
+@media (max-width:960px){.ft-top{grid-template-columns:1fr 1fr}.ft-cta{grid-column:1/-1}}
+@media (max-width:640px){.ft2{padding:40px 0 24px}.ft-top{grid-template-columns:1fr;gap:24px}.ft-addr{font-size:13px}.ft-nav a span{display:none}.ft-cta{display:none}.ft-name{font-size:18px;margin-top:8px}.ft-tel{margin-top:8px}.colophon{margin-top:24px;flex-direction:column;gap:0px}}
+
+/* ---------- motion ---------- */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+.js h1 .ln span{transform:translateY(105%);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.js h1.on .ln span{transform:none}
+.js h1 .ln:nth-child(2) span{transition-delay:.12s}
+.js .hero .fade{opacity:0;transition:opacity .9s .5s}
+.js .hero.on .fade{opacity:1}
+.js .layer{opacity:0;transition:opacity .5s}
+.js .layer.on{opacity:1}
+.js #rows .cs-group{opacity:0;transition:opacity .6s}
+.js #rows.on .cs-group{opacity:1}
+
+@media (max-width:1180px){.layer{grid-template-columns:132px 1fr}.layer .code{font-size:12px;white-space:pre-wrap;word-break:break-word}.layer .lbl b{font-size:15px}}
+@media (max-width:960px){
+  .wrap{padding:0 24px}
+  .hd nav{display:none}
+  .hero{padding-block:56px 48px}
+  .hero .copy,.strata,.side,.consult .body,.term,.works .head,.works .fields,.biz .body,.co .info,.co .contact{grid-column:1/13}
+  .strata{margin-top:56px;margin-right:8px}
+  .st-body{grid-template-columns:52px 1fr}
+  .tk{padding-left:8px;font-size:10px}
+  .tk::after{right:6px}
+  .g-rail{right:10px}
+  .layer{grid-template-columns:1fr}
+  .layer .lbl{border-right:0;padding-bottom:0;display:flex;gap:16px;align-items:baseline;flex-wrap:wrap}
+  .layer .code{font-size:11px;white-space:pre-wrap;word-break:break-all;padding-top:8px}
+  .side{flex-direction:row;align-items:center;margin-bottom:24px}
+  .side .v{writing-mode:horizontal-tb;letter-spacing:.08em;font-size:18px}
+  .side .no{font-size:16px}
+  .side .path{display:none}
+  .sec{padding-block:56px}
+  .cs{margin-right:8px;gap:32px}
+  .cs-group{grid-template-columns:1fr}
+  .cs-cat{border-right:0;border-bottom:1px solid var(--line);padding:16px 16px}
+  .cs-cat b{font-size:18px;margin:0}
+  .cs-cat small{margin-top:8px}
+  .cs-row{grid-template-columns:1fr}
+  .cs-row p{padding:16px 16px 0}
+  .cs-row .arr{display:none}
+  .cs-row .a{border-left:2px solid var(--accent);margin:16px 16px 24px;padding:0 0 0 16px}
+  .term{margin-top:40px;font-size:12px}
+  .term-body .key{width:96px}
+  .works .fields{margin-top:24px}
+  .field svg{width:44px;height:24px}
+  .biz-grid{grid-template-columns:1fr 1fr}
+  .ses-main{grid-column:1/13}
+  .biz-grid{gap:16px}
+
+  .biz-item,.biz-item+.biz-item{padding:24px 16px 24px 0;border-right:0;border-bottom:1px solid var(--line)}
+  .co .contact{margin-top:56px;margin-right:8px}
+  .contact .c-in{padding:24px 24px 32px}
+  .contact .c-row{grid-template-columns:1fr;gap:8px}
+  .contact .c-l{padding-top:0}
+  .contact .bigtel{font-size:26px;white-space:nowrap}
+  .contact p{word-break:keep-all;overflow-wrap:anywhere}
+  .hd{gap:16px}
+  .logo-img{height:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv,.js .layer,.js #rows .cs-group,.js .hero .fade{opacity:1;transform:none}
+  .js h1 .ln span{transform:none}
+}
+
+/* スマホ用メニュー */
+.menu-btn{display:none;align-items:center;gap:16px;background:none;border:0;padding:8px 0 8px 8px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--ink);cursor:pointer}
+.menu-btn .mb-l{position:relative;width:26px;height:12px;display:block}
+.menu-btn .mb-l i{position:absolute;left:0;right:0;height:2px;background:var(--ink);transition:transform .3s cubic-bezier(.6,0,.2,1),top .3s,width .3s}
+.menu-btn .mb-l i:first-child{top:0}
+.menu-btn .mb-l i:last-child{top:10px;left:8px}
+.menu-btn[aria-expanded="true"] .mb-l i:first-child{top:5px;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .mb-l i:last-child{top:5px;left:0;transform:rotate(-45deg)}
+.m-ov{position:fixed;left:0;right:0;top:60px;bottom:0;z-index:40;background:rgba(15,27,45,.45);opacity:0;pointer-events:none;transition:opacity .35s}
+.m-ov.open{opacity:1;pointer-events:auto}
+.mnav{position:fixed;left:0;top:60px;bottom:0;width:min(78vw,330px);z-index:41;background:var(--surface);overflow-y:auto;overscroll-behavior:contain;padding:8px 32px 32px;
+  transform:translateX(-100%);visibility:hidden;transition:transform .42s cubic-bezier(.6,0,.2,1),visibility 0s .42s}
+.mnav.open{transform:none;visibility:visible;transition:transform .42s cubic-bezier(.6,0,.2,1)}
+.mnav .m-g{padding:16px 0;border-bottom:1px solid var(--accent)}
+.mnav .m-p{display:block;font-family:var(--serif);font-weight:700;font-size:17px;letter-spacing:.06em;color:var(--accent);text-decoration:none}
+.mnav .m-p.is-current::after{content:"";display:inline-block;width:6px;height:6px;margin-left:8px;vertical-align:.2em;background:var(--accent)}
+.mnav ul{list-style:none;margin:8px 0 0;padding:0 0 0 16px}
+.mnav li a{display:block;padding:8px 0;font-size:14px;letter-spacing:.04em;color:var(--accent);text-decoration:none;opacity:.85}
+.mnav a:active{opacity:.6}
+.mnav .m-g,.mnav .m-tel{opacity:0;transform:translateX(-12px);transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.mnav.open .m-g,.mnav.open .m-tel{opacity:1;transform:none}
+.mnav.open .m-g:nth-child(2){transition-delay:.05s}.mnav.open .m-g:nth-child(3){transition-delay:.1s}.mnav.open .m-g:nth-child(4){transition-delay:.15s}
+.mnav.open .m-g:nth-child(5){transition-delay:.2s}.mnav.open .m-g:nth-child(6){transition-delay:.25s}.mnav.open .m-tel{transition-delay:.3s}
+.mnav .m-tel{display:block;margin-top:32px;text-decoration:none}
+.mnav .m-tel small{display:block;font-size:11px;color:var(--ink-sub);margin-bottom:8px}
+.mnav .m-tel span{display:block;padding:16px;text-align:center;background:var(--accent);color:#fff;font-family:var(--mono);font-weight:700;font-size:16px}
+html.m-lock{overflow:hidden}
+@media (min-width:961px){.mnav{display:none}}
+@media (prefers-reduced-motion:reduce){.mnav,.mnav.open,.mnav .m-g,.mnav .m-tel,.m-ov{transition:none}}
+@media (max-width:960px){
+  .menu-btn{display:inline-flex}
+  .hd .menu-btn{margin-left:auto}
+}
+
+/* スマホの読みやすさ */
+@media (max-width:640px){
+  body{font-size:16px;line-height:1.9}
+  .eyebrow i{display:none}
+  .eyebrow{font-size:11px;margin-bottom:24px}
+  .lead-sub,.sec-lead{font-size:15px}
+  .biz-grid{grid-template-columns:1fr!important;gap:8px}
+  a.biz-item{padding:16px 16px 16px!important}
+  .biz-item h3{font-size:18px;margin:0 0 8px;line-height:1.45}
+  .biz-item p{margin:0}
+  a.biz-item{position:relative}
+  .biz-item .go{position:absolute;right:16px;top:18px;font-size:16px}
+  .ses-lead{font-size:15px}
+  .h2link{display:inline}
+  .h2link .mono{margin-left:8px}
+  .cs-row .q{font-size:17px}
+  .cs-row .a{font-size:15px}
+  /* 文字の詰まり対策 */
+  .wrap{padding-inline:24px}
+  body{letter-spacing:.05em}
+  p,li,dd,dt{letter-spacing:.05em;line-break:strict;text-wrap:pretty}
+  p{line-height:2}
+  h1,h2,h3{letter-spacing:.01em;line-height:1.45}
+  p+p{margin-top:1.1em}
+  .mono,code,pre,.st-layers *,.term *{letter-spacing:0}
+  /* トップのメリハリ */
+  .hero h1{font-size:38px;letter-spacing:0;line-height:1.35}
+  .eyebrow{letter-spacing:0;white-space:nowrap;font-size:11px}
+  .hero .lead{margin-top:32px;font-size:16px;letter-spacing:.02em;line-height:1.85}
+  .hero .lead-sub{display:none}
+}
+
+/* ご相談：3つの枠を1つの表にまとめて小さく */
+.cs{gap:0;border:1px solid var(--ink);background:var(--surface);position:relative}
+.cs::after{content:"";position:absolute;left:8px;top:8px;right:-8px;bottom:-8px;border:1px solid var(--ink);z-index:-1;background:repeating-linear-gradient(45deg,#BFD0EA 0 1px,transparent 1px 7px)}
+.cs-group{border:0;grid-template-columns:184px minmax(0,1fr)}
+.cs-group+.cs-group{border-top:1px solid var(--ink)}
+.cs-group::after{display:none}
+.cs-cat{padding:16px 24px}
+.cs-cat b{font-size:16px}
+.cs-cat small{margin-top:0}
+.cs-row{grid-template-columns:minmax(0,1fr) 32px minmax(0,1fr)}
+.cs-row p{padding:16px 24px;font-size:14px;line-height:1.7}
+.cs-row .q{font-size:15px;line-height:1.7}
+/* 事業内容：枠を小さく */
+.biz-grid{gap:8px;margin-top:24px}
+a.biz-item{padding:16px 48px 16px 24px!important;border-top-width:3px!important;position:relative}
+.biz-item h3{font-size:17px;margin:0 0 8px}
+.biz-item p{font-size:13px;margin:0}
+.biz-item .go{position:absolute;right:20px;top:16px;margin:0}
+@media (max-width:960px){
+  .cs{margin-right:8px}
+  .cs-group{grid-template-columns:1fr}
+  .cs-cat{padding:16px}
+  .cs-cat b{font-size:16px}
+  .cs-row{grid-template-columns:1fr}
+  .cs-row p{padding:16px 16px 0}
+  .cs-row .q{font-size:15px}
+  .cs-row .a{font-size:14px;margin:8px 16px 16px;padding:0 0 0 16px}
+  .biz-grid{gap:8px}
+  a.biz-item{padding:16px 48px 16px 16px!important}
+  .biz-item h3{font-size:16px}
+}
+
+
+/* カードを減らして線で区切る */
+.works .fields{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.works .field{border:0;border-left:1px solid var(--line);padding:16px 24px}
+.works .field:first-child{border-top:0;border-left:0;padding-left:0}
+.biz-grid{gap:0 32px;border-top:1px solid var(--ink)!important}
+a.biz-item{border:0!important;border-bottom:1px solid var(--line)!important;background:none;padding:16px 32px 16px 0!important}
+a.biz-item .go{right:0}
+@media (hover:hover){a.biz-item:hover{border-bottom-color:var(--accent)!important;background:none}}
+.cs{border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);background:var(--surface)}
+.cs::after{display:none}
+.cs-group+.cs-group{border-top:1px solid var(--line)}
+@media (max-width:960px){
+  .works .fields{grid-template-columns:1fr;border-bottom:0}
+  .works .field,.works .field:first-child{border-left:0;padding:8px 0;border-bottom:1px solid var(--line)}
+  .biz-grid{gap:0}
+  a.biz-item{padding:16px 40px 16px 0!important}
+  .cs{margin-right:0}
+}
+
+/* 制作実績：イラストを大きく */
+.works .field{flex-direction:column;align-items:flex-start;gap:16px;padding:24px 24px 24px 32px}
+.works .field:first-child{padding-left:0}
+.works .field svg{width:144px;height:80px}
+.works .field svg *{stroke-width:.8;stroke-linecap:round;stroke-linejoin:round}
+.works .field b{font-size:18px}
+.works .field p{font-size:14px;line-height:1.7;color:var(--ink-sub);margin:-8px 0 0}
+.js .works .field svg *{stroke-dasharray:1;stroke-dashoffset:1}
+.works .head.on .field svg *{stroke-dashoffset:0;transition:stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1)}
+.works .head.on .field:nth-child(2) svg *{transition-delay:.25s}
+.works .head.on .field:nth-child(3) svg *{transition-delay:.5s}
+@media (prefers-reduced-motion:reduce){.js .works .field svg *{stroke-dasharray:none;stroke-dashoffset:0}}
+@media (max-width:960px){
+  .works .field,.works .field:first-child{display:grid;grid-template-columns:88px 1fr;column-gap:16px;row-gap:0;align-items:center;padding:16px 0}
+  .works .field svg{grid-row:1/3}
+  .works .field p{margin:0;font-size:13px}
+  .works .field svg{width:88px;height:49px}
+  .works .field b{font-size:17px}
+}
+/* PCのメニュー */
+@media (min-width:961px){
+  header .hd{height:72px;gap:32px}
+  header .hd nav{align-self:stretch;margin-left:auto}
+  header .hd nav ul{height:100%;gap:0;font-size:14px}
+  header .hd nav .nv{position:relative;display:flex}
+  header .hd nav .nv>a{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:0;padding:0 24px;height:100%;border-left:1px solid var(--line);position:relative;transition:color .2s,background .2s}
+  header .hd nav .nv>a b{font-weight:700;font-size:14px;line-height:1.4;letter-spacing:.04em}
+  header .hd nav .nv>a small{font-family:var(--mono);font-size:10px;letter-spacing:.16em;color:var(--ink-sub);line-height:1.4;transition:color .2s}
+  header .hd nav .nv>a::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+  header .hd nav .nv>a:hover,header .hd nav .nv:focus-within>a{color:var(--accent);background:#fff}
+  header .hd nav .nv>a:hover small,header .hd nav .nv>a.is-current small{color:var(--accent)}
+  header .hd nav .nv>a:hover::after,header .hd nav .nv>a.is-current::after{transform:scaleX(1)}
+  header .hd nav .nv>a.is-current{color:var(--accent)}
+  header .hd nav .nv>a.nav-cta{background:var(--accent);color:#fff;border-left:0;padding:0 32px;margin-left:16px}
+  header .hd nav .nv>a.nav-cta small{color:#BFD6F7}
+  header .hd nav .nv>a.nav-cta::after{display:none}
+  header .hd nav .nv>a.nav-cta:hover{background:var(--accent-d);color:#fff}
+  header .hd nav .nv>a.nav-cta:hover small{color:#fff}
+  header .hd nav .dd{position:absolute;top:100%;left:0;min-width:232px;display:block;height:auto;background:#fff;border:1px solid var(--ink);border-top:3px solid var(--accent);padding:8px 0;opacity:0;visibility:hidden;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility 0s .2s;z-index:30}
+  header .hd nav .nv:hover .dd,header .hd nav .nv:focus-within .dd{opacity:1;visibility:visible;transform:none;transition:opacity .2s,transform .2s}
+  header .hd nav .dd li a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:8px 24px;font-size:14px;color:var(--ink)}
+  header .hd nav .dd li a i{font-style:normal;font-family:var(--mono);color:var(--accent);font-size:12px;transition:transform .2s}
+  header .hd nav .dd li a:hover{background:var(--accent-t);color:var(--accent)}
+  header .hd nav .dd li a:hover i{transform:translateX(4px)}
+  header .hd nav .dd .dd-h a{font-weight:700;border-bottom:1px solid var(--line);margin-bottom:8px;padding-bottom:16px}
+}
+
+@media (max-width:560px){
+  .hd .logo b{font-size:14px;white-space:nowrap;letter-spacing:.02em}
+  .hd .logo{gap:8px}
+  .hd .tel{font-size:11px;padding:8px 8px}
+}
+/* 写真枠（差し替え用） */
+.photo{margin:0;position:relative}
+.photo .ph{position:relative;border:1px solid var(--ink);background:var(--surface);overflow:hidden;display:block}
+.photo .ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(45deg,#E3EAF5 0 1px,transparent 1px 9px)}
+.photo .ph img{position:relative;display:block;width:100%;height:100%;object-fit:cover}
+.photo .ph .slot{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center;padding:16px}
+.photo .ph .slot b{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--accent);background:var(--surface);padding:0px 8px;border:1px solid var(--accent)}
+.photo .ph .slot span{font-family:var(--mono);font-size:11px;color:var(--ink-sub);background:var(--surface);padding:0 8px}
+.photo .ph i{position:absolute;width:14px;height:14px;border-color:var(--accent);border-style:solid;border-width:0}
+.photo .ph i:nth-of-type(1){left:10px;top:10px;border-left-width:2px;border-top-width:2px}
+.photo .ph i:nth-of-type(2){right:10px;top:10px;border-right-width:2px;border-top-width:2px}
+.photo .ph i:nth-of-type(3){left:10px;bottom:10px;border-left-width:2px;border-bottom-width:2px}
+.photo .ph i:nth-of-type(4){right:10px;bottom:10px;border-right-width:2px;border-bottom-width:2px}
+.photo figcaption{display:flex;gap:8px;align-items:baseline;margin-top:8px;font-size:13px;color:var(--ink-sub)}
+.photo figcaption .mono{font-size:11px;color:var(--accent)}
+.dark .photo .ph{border-color:#5F80B2;background:#21436F}
+.dark .photo .ph::before{background:repeating-linear-gradient(45deg,#3A5F95 0 1px,transparent 1px 9px)}
+.dark .photo .ph .slot b,.dark .photo .ph .slot span{background:#21436F}
+.dark .photo .ph .slot span{color:#C3D0E3}
+.dark .photo .ph .slot b{color:var(--hi);border-color:var(--hi)}
+.dark .photo .ph i{border-color:var(--hi)}
+.dark .photo figcaption{color:var(--term-sub)}
+.dark .photo figcaption .mono{color:var(--hi)}
+
+
+/* 章：小さな章名ラベルは出さない */
+.sec[data-no]{position:relative;isolation:isolate}
+.sec[data-no] > .side{display:none}
+/* 章名の列をなくした分、本文を左に寄せてトップの冒頭と左端をそろえる */
+@media (min-width:961px){.sec[data-no]{grid-template-columns:0 repeat(11,1fr);padding-left:16px}}
+
+/* 章の見出し：上に英字ラベル */
+h2[data-en]{font-size:clamp(26px,2.4vw,32px);line-height:1.45;letter-spacing:.03em}
+h2[data-en]::before{content:attr(data-en);display:block;font-family:var(--mono);font-size:12px;font-weight:700;letter-spacing:.22em;line-height:1;color:var(--accent);margin-bottom:8px}
+.dark h2[data-en]::before{color:var(--hi)}
+h2[data-en] .nw .mono{margin-left:.45em}
+@media (max-width:960px){h2[data-en]{font-size:24px;letter-spacing:.02em}h2[data-en]::before{font-size:11px;margin-bottom:8px}}
+
+/* 全体の動き（JSが動くときだけ） */
+.fx .sec[data-no] > .fx-line{position:absolute;left:40px;right:40px;top:0;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 1.2s cubic-bezier(.6,0,.2,1)}
+.fx .sec[data-no].in > .fx-line{transform:scaleX(1)}
+.dark .fx-line{background:var(--hi)!important}
+.fx .rv .st{opacity:0;transform:translateY(14px);transition:opacity .55s ease,transform .55s cubic-bezier(.2,.7,.2,1),color .2s,border-color .2s,background .2s}
+.fx .rv.on .st{opacity:1;transform:none}
+header::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:calc(var(--sp,0) * 100%);background:var(--accent);pointer-events:none}
+@media (max-width:640px){.fx .sec[data-no] > .fx-line{left:20px;right:20px}}
+@media (prefers-reduced-motion:reduce){.fx .rv .st{opacity:1!important;transform:none!important}.fx .sec[data-no] > .fx-line{transform:scaleX(1)}}
+
+/* ページ移動の青い帯 */
+.pt{position:fixed;inset:0;z-index:100;background:var(--accent);pointer-events:none;transform:scaleX(0);transform-origin:left;transition:transform .32s cubic-bezier(.7,0,.3,1);display:flex;align-items:center;justify-content:center}
+.pt span{font-family:var(--mono);font-size:13px;color:#fff;letter-spacing:.08em;opacity:0;transition:opacity .15s}
+.pt.in{transform:scaleX(1)}
+.pt.in span{opacity:1;transition-delay:.18s}
+html.pt-arrive .pt{transform:scaleX(1);transition:none}
+.pt.out{transform:scaleX(0);transform-origin:right;transition:transform .42s cubic-bezier(.7,0,.3,1)}
+/* COBOL → React */
+.morph{display:flex;flex-direction:column}
+.morph .term-bar{display:flex;align-items:center;gap:8px}
+.morph .mf{font-family:var(--mono)}
+.mtabs{margin-left:auto;display:flex;border:1px solid var(--term-line)}
+.mtabs button{font-family:var(--mono);font-size:11px;letter-spacing:.04em;padding:0px 8px;background:none;border:0;color:var(--term-sub);cursor:pointer}
+.mtabs button.on{background:#E6ECF5;color:var(--term)}
+.morph-body{margin:0;padding:24px 24px;font-family:var(--mono);font-size:14px;line-height:1.9;color:#E6ECF5;white-space:pre;overflow:hidden;min-height:calc(6 * 1.9em + 44px)}
+.morph-body .k{color:var(--hi)}
+.morph-body code{display:block}
+.morph-body .ml{display:block;position:relative;padding-left:32px;margin:0 -24px;padding-right:24px;transition:background .15s}
+.morph-body .ml i{position:absolute;left:20px;top:.2em;width:22px;font-style:normal;color:var(--term-sub);opacity:.55;font-size:.85em}
+.morph-body .ml.read{background:rgba(127,176,245,.14);box-shadow:inset 2px 0 0 var(--hi)}
+.morph-body .ml.write{background:rgba(159,225,192,.12);box-shadow:inset 2px 0 0 #9FE1C0}
+.morph-body .mc{display:inline-block;width:.55em;height:1.1em;margin-left:0px;vertical-align:-.2em;background:var(--hi);animation:mcb 1s steps(1) infinite}
+@keyframes mcb{50%{opacity:0}}
+.morph-cap .ok{color:#9FE1C0;margin-right:8px}
+.mstat{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.morph-cap{margin:0;padding:16px 24px;border-top:1px solid var(--term-line);font-size:13px;color:var(--term-sub)}
+.morph-cap .mono{color:var(--hi);font-size:12px}
+@media (max-width:640px){.morph-body{font-size:11.5px;padding:16px 16px}.morph-body .ml{margin:0 -16px;padding-left:32px;padding-right:16px}.morph-body .ml i{left:12px}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="./"><img class="logo-img" src="data:image/png;base64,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" alt="有限会社シード" width="94" height="30"></a>
+    <nav><ul>
+      <li class="nv has-dd"><a href="company/"><b>会社案内</b><small>COMPANY</small></a><ul class="dd"><li class="dd-h"><a href="company/">会社案内トップ<i>→</i></a></li><li><a href="company/#overview">会社概要<i>→</i></a></li><li><a href="company/#ceo">代表あいさつ<i>→</i></a></li><li><a href="company/#name">社名の由来<i>→</i></a></li><li><a href="company/#access">アクセス<i>→</i></a></li></ul></li>
+      <li class="nv has-dd"><a href="services/"><b>事業内容</b><small>SERVICES</small></a><ul class="dd"><li class="dd-h"><a href="services/">事業内容トップ<i>→</i></a></li><li><a href="services/#flow">対応する工程<i>→</i></a></li><li><a href="services/#list">サービス一覧<i>→</i></a></li><li><a href="services/#ses">SES<i>→</i></a></li><li><a href="services/#legacy">引き継ぎと保守<i>→</i></a></li></ul></li>
+      <li class="nv has-dd"><a href="achievements/"><b>制作実績</b><small>WORKS</small></a><ul class="dd"><li class="dd-h"><a href="achievements/">制作実績トップ<i>→</i></a></li><li><a href="achievements/#list">実績一覧<i>→</i></a></li><li><a href="achievements/#tech">対応技術<i>→</i></a></li></ul></li>
+      <li class="nv has-dd"><a href="recruit/"><b>採用情報</b><small>RECRUIT</small></a><ul class="dd"><li class="dd-h"><a href="recruit/">採用情報トップ<i>→</i></a></li><li><a href="recruit/#message">メッセージ<i>→</i></a></li><li><a href="recruit/#jobs">募集要項<i>→</i></a></li></ul></li>
+      <li class="nv"><a href="contact/" class="nav-cta"><b>お問い合わせ</b><small>CONTACT</small></a></li>
+    </ul></nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="メニューを開く"><span class="mb-t">MENU</span><span class="mb-l"><i></i><i></i></span></button>
+  </div>
+  <div class="m-ov" aria-hidden="true"></div>
+  <div class="mnav" id="mnav" role="navigation" aria-label="メニュー"><div class="m-g"><a href="./" class="m-p is-current" aria-current="page">トップ</a></div><div class="m-g"><a href="company/" class="m-p">会社案内</a><ul><li><a href="company/#overview">会社概要</a></li><li><a href="company/#ceo">代表あいさつ</a></li><li><a href="company/#name">社名の由来</a></li><li><a href="company/#access">アクセス</a></li></ul></div><div class="m-g"><a href="services/" class="m-p">事業内容</a><ul><li><a href="services/#flow">対応する工程</a></li><li><a href="services/#list">サービス一覧</a></li><li><a href="services/#ses">SES</a></li><li><a href="services/#legacy">引き継ぎと保守</a></li></ul></div><div class="m-g"><a href="achievements/" class="m-p">制作実績</a><ul><li><a href="achievements/#list">実績一覧</a></li><li><a href="achievements/#tech">対応技術</a></li></ul></div><div class="m-g"><a href="recruit/" class="m-p">採用情報</a><ul><li><a href="recruit/#message">メッセージ</a></li><li><a href="recruit/#jobs">募集要項</a></li></ul></div><div class="m-g"><a href="contact/" class="m-p">お問い合わせ</a></div><a class="m-tel" href="tel:0789344744"><small>お電話でのご相談　平日 9:00-18:00</small><span>078-934-4744</span></a></div>
+  <script>(function(){const b=document.currentScript.parentElement.querySelector('.menu-btn'),m=document.getElementById('mnav'),ov=document.currentScript.parentElement.querySelector('.m-ov');
+  function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');b.querySelector('.mb-t').textContent=o?'CLOSE':'MENU';
+    m.style.top=ov.style.top=b.closest('header').getBoundingClientRect().bottom+'px';m.classList.toggle('open',o);ov.classList.toggle('open',o);document.documentElement.classList.toggle('m-lock',o);}
+  b.addEventListener('click',()=>set(b.getAttribute('aria-expanded')!=='true'));
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false);});
+  ov.addEventListener('click',()=>set(false));})();</script>
+</header>
+
+<main>
+  <div class="hero" id="hero">
+    <div class="wrap grid">
+      <div class="copy">
+        <p class="eyebrow fade"><i></i><b>&gt;</b> software engineering since 1987 — Akashi, Hyogo</p>
+        <h1 id="h1"><span class="ln"><span>技術と信頼で</span></span><span class="ln"><span>ビジネスを<em>支える</em></span></span></h1>
+        <p class="lead fade"><span class="nw">アセンブラで書く組込み制御から</span><span class="nw">Reactで作るWebシステムまで。</span><br><span class="nw"><strong class="co">有限会社シード</strong>は<span class="since-yrs">40</span>年にわたり</span><span class="nw">時代ごとの技術で</span><span class="nw">システムを作ってきました。</span></p>
+        <p class="lead-sub fade"><span class="nw">1987年の創業以来、</span><span class="nw">三菱電機グループをはじめとする企業と</span><span class="nw">長くお付き合いを続けています。</span></p>
+      </div>
+
+      <figure class="strata" aria-label="シードが扱う技術の層。下から組込み・制御系、業務アプリケーション、Webシステム">
+        <div class="st-bar"><span class="dots"><i></i><i></i><i></i></span>stack.layers<span class="t">year <b id="yr">1987</b></span><span class="st-prog" aria-hidden="true"><i id="yrbar"></i></span></div>
+        <div class="st-body">
+          <div class="gutter" aria-hidden="true">
+            <div class="g-rail"><i id="tlfill"></i></div>
+            <span class="tk tk-now" data-y="2027" style="bottom:100%">NOW</span>
+            <span class="tk" data-y="2017" style="bottom:75%">2017</span>
+            <span class="tk" data-y="2007" style="bottom:50%">2007</span>
+            <span class="tk" data-y="1997" style="bottom:25%">1997</span>
+            <span class="tk" data-y="1987" style="bottom:0%">1987</span>
+          </div>
+          <div class="st-layers">
+        <div class="layer now" data-i="2">
+          <div class="lbl"><b>Webシステム</b><span>React / Java / C#</span></div>
+          <div class="code" data-code='<span class="k">export</span> <span class="k">function</span> Orders() {
+  <span class="k">return</span> &amp;lt;OrderList /&amp;gt;;<span class="caret"></span>'></div>
+        </div>
+        <div class="layer" data-i="1">
+          <div class="lbl"><b>業務アプリケーション</b><span>COBOL / VB6</span></div>
+          <div class="code" data-code='<span class="k">MOVE</span> WS-QTY <span class="k">TO</span> OUT-QTY.
+<span class="k">Private Sub</span> cmdSave_Click()'></div>
+        </div>
+        <div class="layer" data-i="0">
+          <div class="lbl"><b>組込み・制御系</b><span>Assembler</span></div>
+          <div class="code" data-code='<span class="k">MOV</span>  A, #01H     <span class="c">; init</span>
+<span class="k">JNZ</span>  LOOP'></div>
+        </div>
+          </div>
+        </div>
+        <div class="st-foot"><span>since 1987</span><span class="yrs"><b id="yrs">0</b> years</span></div>
+      </figure>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-in">
+    <span><b>ASM</b>組込み・制御系</span><span><b>COBOL</b>基幹業務システム</span><span><b>VB6</b>業務アプリケーション</span><span><b>JAVA</b>業務・Webシステム</span><span><b>C#</b>業務・Webシステム</span><span><b>REACT</b>Webフロントエンド</span><span><b>NET</b>ネットワークシステム</span><span><b>SAT</b>衛星通信</span>
+    <span><b>ASM</b>組込み・制御系</span><span><b>COBOL</b>基幹業務システム</span><span><b>VB6</b>業務アプリケーション</span><span><b>JAVA</b>業務・Webシステム</span><span><b>C#</b>業務・Webシステム</span><span><b>REACT</b>Webフロントエンド</span><span><b>NET</b>ネットワークシステム</span><span><b>SAT</b>衛星通信</span>
+  </div></div>
+
+  <!-- 01 -->
+  <section class="consult" id="consult">
+    <div class="wrap grid sec" data-no="01" data-name="ご相談の入口">
+      <div class="side"><span class="no">01</span><span class="v">ご相談の入口</span><span class="path">/consult</span></div>
+      <div class="body">
+        <div class="consult-head rv">
+          <h2 data-en="CONSULT">よくいただくご相談</h2>
+          <p class="sec-lead">困っていることをそのままお聞かせください。</p>
+        </div>
+        <div class="cs" id="rows">
+          <div class="cs-group" id="cs-new"><div class="cs-cat"><b>業務の悩み</b><small>これから作る</small></div><div class="cs-rows"><div class="cs-row"><p class="q">業務が<b>Excelと紙の台帳</b>で回っていて、転記や集計に追われている</p><span class="arr" aria-hidden="true">→</span><p class="a">業務の流れを一緒に整理し、必要な部分からデジタル化します</p></div><div class="cs-row"><p class="q">市販のアプリが<b>使いにくい</b>ので専用のアプリを作りたい</p><span class="arr" aria-hidden="true">→</span><p class="a">いまの仕事の進め方をうかがい、使う人に合わせたアプリを作ります</p></div></div></div>
+          <div class="cs-group" id="cs-legacy"><div class="cs-cat"><b><span class="nw">構築済の</span><span class="nw">システム</span></b><small>今あるものを引き継ぐ</small></div><div class="cs-rows"><div class="cs-row"><p class="q"><b>COBOLやVB6</b>のシステムが現役だが、触れる人が社内にいない</p><span class="arr" aria-hidden="true">→</span><p class="a">現行の仕様を読み解いたうえで、改修か移行かをご提案します</p></div></div></div>
+          <div class="cs-group"><div class="cs-cat"><b>運用・保守</b><small>動かし続ける</small></div><div class="cs-rows"><div class="cs-row"><p class="q">稼働中のシステムを<b>継続して見てくれる先</b>がほしい</p><span class="arr" aria-hidden="true">→</span><p class="a">監視と一次対応、セキュリティパッチ適用、運用ドキュメントの整備、性能改善まで続けて担当します</p></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 terminal -->
+
+  <!-- 03 works -->
+  <section class="works" id="works">
+    <div class="wrap grid sec" data-no="02" data-name="実績">
+      <div class="side"><span class="no">02</span><span class="v">実績</span><span class="path">/works</span></div>
+      <div class="head rv">
+        <h2 data-en="WORKS"><a class="h2link" href="achievements/">制作実績<span class="mono">→</span></a></h2>
+        <p class="sec-lead"><span class="nw">通信や機器制御のように、</span><span class="nw">止まると影響の大きい分野で</span><span class="nw">設計・開発を重ねてきました。</span></p>
+        <ul class="fields">
+          <li class="field"><svg viewBox="0 0 72 40"><rect pathLength="1" x="28" y="14" width="16" height="12"/><rect pathLength="1" x="4" y="16" width="20" height="8"/><rect pathLength="1" x="48" y="16" width="20" height="8"/><path pathLength="1" d="M36 26v8M30 36a8 8 0 0 1 12 0"/></svg><b>衛星通信</b><p>衛星通信機器や衛星ナビゲーションシステムのソフトウェアを開発してきました。</p></li>
+          <li class="field"><svg viewBox="0 0 72 40"><path pathLength="1" d="M10 36h28M24 36V22l18-10 12 6"/><circle pathLength="1" cx="24" cy="22" r="3"/><circle pathLength="1" cx="42" cy="12" r="3"/><path pathLength="1" d="M54 18l6-4M54 18l6 4"/></svg><b>産業用機器制御</b><p>硬貨・紙幣センサーや出納機など、機器を動かす制御ソフトウェアを手がけています。</p></li>
+          <li class="field"><svg viewBox="0 0 72 40"><circle pathLength="1" cx="12" cy="20" r="5"/><circle pathLength="1" cx="36" cy="8" r="5"/><circle pathLength="1" cx="36" cy="32" r="5"/><circle pathLength="1" cx="60" cy="20" r="5"/><path pathLength="1" d="M17 18l14-8M17 22l14 8M41 10l14 8M41 30l14-8M36 13v14"/></svg><b>ネットワークシステム</b><p>自治体向け防災システムなど、通信でつながるシステムを開発してきました。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 biz -->
+  <section class="biz" id="biz">
+    <div class="wrap grid sec" data-no="03" data-name="事業内容">
+      <div class="side"><span class="no">03</span><span class="v">事業内容</span><span class="path">/service</span></div>
+      <div class="body">
+        <h2 data-en="SERVICES" class="rv"><a class="h2link" href="services/">事業内容<span class="mono">→</span></a></h2>
+        <p class="sec-lead rv">要件定義・設計から開発、納品後の保守まで、まとめてお任せいただけます。</p>
+        <div class="biz-grid rv">
+          <a class="biz-item" href="services/#design"><h3>分析・設計</h3><p>要件定義から設計書の作成まで</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#embedded"><h3>エンベデッド開発</h3><p>機器を動かす制御・監視ソフト</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#app"><h3><span class="nw">業務アプリケーション</span><span class="nw">開発</span></h3><p>パソコンで動く業務アプリ</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#web"><h3>業務システム開発</h3><p>ブラウザで動く業務システム</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#support"><h3>開発支援</h3><p>進行中の案件に工程単位で参加</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#maintenance"><h3>保守の引き継ぎ</h3><p>COBOLなど古いシステムの保守</p><span class="go mono">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 ses -->
+  <section class="ses" id="ses">
+    <div class="wrap grid sec" data-no="04" data-name="SES">
+      <div class="side"><span class="no">04</span><span class="v">SES</span><span class="path">/ses</span></div>
+      <div class="ses-main rv">
+        <h2 data-en="SES"><a class="h2link" href="services/#ses">SES<span class="mono">→</span></a></h2>
+        <p class="ses-lead">準委任契約で、協力会社様と一緒に仕事をしています。一緒に仕事ができる会社を探しています。</p>
+        <div class="biz-grid ses-grid">
+          <a class="biz-item" href="services/#ses"><h3>エンジニアの参画</h3><p>シードのエンジニアが協力会社様の案件に参画</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="services/#ses"><h3>案件のご紹介</h3><p>シードが関わる案件を協力会社様にご紹介</p><span class="go mono">→</span></a>
+          <a class="biz-item" href="contact/"><h3>協業のご相談</h3><p>協力会社様からのお問い合わせ窓口</p><span class="go mono">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 company -->
+  <section class="co" id="contact">
+    <div class="wrap grid sec" data-no="05" data-name="会社概要">
+      <div class="side"><span class="no">05</span><span class="v">会社概要</span><span class="path">/company</span></div>
+      <div class="info rv">
+        <h2 data-en="COMPANY"><a class="h2link" href="company/">会社案内<span class="mono">→</span></a></h2>
+        <div style="margin-top:32px"><figure class="photo "><div class="ph" style="aspect-ratio:21/9"><div class="slot"><b>PHOTO</b><span>事務所・社内の様子（横長）</span><span>21:9 / 1680×720px</span></div><i></i><i></i><i></i><i></i></div><figcaption><span class="mono">OFFICE</span>明石・大久保の事務所</figcaption></figure></div>
+        <dl>
+          <div><dt>創業</dt><dd><span class="mono">1987</span>年（昭和<span class="mono">62</span>年）</dd></div>
+          <div><dt>所在地</dt><dd>〒674-0058<br>兵庫県明石市大久保町駅前1-5-6 アルファⅡ大久保3F</dd></div>
+          <div><dt>電話</dt><dd class="mono">078-934-4744</dd></div>
+        </dl>
+      </div>
+      <aside class="contact rv">
+        <div class="c-bar"><span class="dots"><i></i><i></i><i></i></span>contact</div>
+        <div class="c-in">
+          <h3>お問い合わせ</h3>
+          <p><span class="nw">お電話またはフォームから</span><span class="nw">ご連絡ください。</span></p>
+          <div class="c-row"><span class="c-l">TEL</span><div><a class="bigtel" href="tel:0789344744">078-934-4744</a><span class="fax">平日 9:00-18:00</span></div></div>
+          <div class="c-row"><span class="c-l">FORM</span><div><a class="btn" href="contact/">お問い合わせフォームへ<span class="mono">→</span></a><span class="fax">24時間受付</span></div></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="ft2">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-co">
+        <p class="ft-name">有限会社シード</p>
+        <p class="ft-addr">〒674-0058<br>兵庫県明石市大久保町駅前1-5-6<br>アルファⅡ大久保3F</p>
+        <p class="ft-tel"><span>TEL</span><a href="tel:0789344744">078-934-4744</a><br><span>FAX</span>078-934-4743</p>
+      </div>
+      <nav class="ft-nav" aria-label="サイトマップ">
+        <p class="ft-h">sitemap</p>
+        <ul>
+          <li><a href="./"><b>トップ</b><span>/</span></a></li>
+          <li><a href="company/"><b>会社案内</b><span>/company</span></a></li>
+          <li><a href="services/"><b>事業内容</b><span>/services</span></a></li>
+          <li><a href="achievements/"><b>制作実績</b><span>/works</span></a></li>
+          <li><a href="recruit/"><b>採用情報</b><span>/recruit</span></a></li>
+          <li><a href="contact/"><b>お問い合わせ</b><span>/contact</span></a></li>
+          <li><a href="policy/"><b>プライバシーポリシー</b><span>/policy</span></a></li>
+        </ul>
+      </nav>
+      <div class="ft-cta">
+        <p class="ft-h">contact</p>
+        <a class="ft-form" href="contact/">お問い合わせフォーム<span>→</span></a>
+        <p class="ft-hrs">お電話の受付　平日 9:00-18:00</p>
+      </div>
+    </div>
+    <div class="colophon"><span>© <span class="cy">2026</span> 有限会社シード</span><span>since 1987 — Akashi, Hyogo</span><a class="ft-top-link" href="#">↑ ページの先頭へ</a></div>
+  </div>
+  <script>document.querySelectorAll('.cy').forEach(e=>e.textContent=new Date().getFullYear())</script>
+</footer>
+
+<script>
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+// ---- typing for strata code (HTML-aware) ----
+async function typeHTML(el,html,speed){
+  if(reduce){el.innerHTML=html;return;}
+  const tmp=document.createElement('div');tmp.innerHTML=html;
+  el.innerHTML='';
+  async function walk(src,dst){
+    for(const node of [...src.childNodes]){
+      if(node.nodeType===3){
+        const t=document.createTextNode('');dst.appendChild(t);
+        for(const ch of node.textContent){t.textContent+=ch;if(ch!==' ')await sleep(speed);}
+      }else{
+        const c=node.cloneNode(false);dst.appendChild(c);await walk(node,c);
+      }
+    }
+  }
+  await walk(tmp,el);
+}
+
+
+
+// ---- 年号は毎年自動で更新（1987年創業から今年まで。最低でも40年） ----
+const END=Math.max(2027,new Date().getFullYear());
+const SPAN=END-1987;
+document.querySelectorAll('.since-yrs').forEach(e=>e.textContent=SPAN);
+const nowTick=document.querySelector('.tk-now'); if(nowTick) nowTick.dataset.y=END;
+document.querySelectorAll('.tk:not(.tk-now)').forEach(k=>{k.style.bottom=((+k.dataset.y-1987)/SPAN*100)+'%';});
+// ---- 年のカウンターと時間軸：1987 → 今年 ----
+function setYear(y){
+  const t=(y-1987)/SPAN;
+  document.getElementById('yr').textContent=y;
+  document.getElementById('yrbar').style.width=(t*100)+'%';
+  const f=document.getElementById('tlfill'); if(f) f.style.height=(t*100)+'%';
+  document.querySelectorAll('.tk').forEach(k=>k.classList.toggle('on',+k.dataset.y<=y));
+  const ys=document.getElementById('yrs'); if(ys) ys.textContent=y-1987;
+}
+async function runYears(){
+  if(reduce){setYear(END);return;}
+  for(let y=1987;y<=END;y++){setYear(y);await sleep(y<END-2?105:220);}
+}
+// ---- 地層図：1987 → NOW を自動で再生する ----
+(async function hero(){
+  const h=document.getElementById('hero'),h1=document.getElementById('h1');
+  const layers=[...document.querySelectorAll('.layer')].sort((a,b)=>a.dataset.i-b.dataset.i);
+  const typed=new Set();
+  function showLayer(l){
+    l.classList.add('on');
+    if(!typed.has(l)){typed.add(l);typeHTML(l.querySelector('.code'),l.querySelector('.code').dataset.code,18);}
+  }
+  await sleep(120);h1.classList.add('on');h.classList.add('on');
+  // 地層図が画面に入ってから再生を始める（スマホでは見出しの下にあるため）
+  const fig=document.querySelector('.strata');
+  await new Promise(res=>{
+    if(!('IntersectionObserver' in window)){res();return;}
+    const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();res();}},{rootMargin:'0px 0px -35% 0px'});
+    o.observe(fig);
+  });
+  await sleep(250);document.querySelector('.st-foot').classList.add('on');
+  runYears();
+  for(const l of layers){showLayer(l);await sleep(900);}
+})();
+
+// ---- reveal on scroll ----
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}}),{rootMargin:'0px 0px -12% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// table rows one by one
+const rows=document.getElementById('rows');
+[...rows.children].forEach((r,i)=>r.style.transitionDelay=(i*.12)+'s');
+const rio=new IntersectionObserver(es=>{if(es[0].isIntersecting){rows.classList.add('on');rio.disconnect();}},{rootMargin:'0px 0px -15% 0px'});
+rio.observe(rows);
+
+// ---- terminal ----
+</script>
+<div class="pt" aria-hidden="true"><span></span></div>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var A='#%&*+<>/=01ABCDEFXYZ', W='＃％＆＊＋＜＞／＝０１ＡＢＣＸＹＺ';
+  function rnd(c){ if(c===' '||c==='\n')return c; var s=c.charCodeAt(0)<128?A:W; return s[Math.random()*s.length|0]; }
+  // 文字列 from を to に、左から順に解読するように置き換える
+  function decode(set, to, ms, done){
+    var t0=null;
+    function step(t){ if(t0===null)t0=t; var p=Math.min(1,(t-t0)/ms), n=Math.floor(p*to.length), out='';
+      for(var i=0;i<to.length;i++) out += i<n ? to[i] : rnd(to[i]);
+      set(out); if(p<1) requestAnimationFrame(step); else { set(to); done&&done(); } }
+    requestAnimationFrame(step);
+  }
+  // ---- 7. ページ移動の青い帯 ----
+  var pt=document.querySelector('.pt'), root=document.documentElement;
+  // ---- 全体の動き ----
+  root.classList.add('fx');
+  // 読んだ位置の線
+  var spT=0; function sp(){ spT=0; var h=document.documentElement.scrollHeight-innerHeight; root.style.setProperty('--sp', h>0?Math.min(1,scrollY/h):0); }
+  addEventListener('scroll',function(){ if(!spT) spT=requestAnimationFrame(sp); },{passive:true}); sp();
+  // 章：番号が浮かび上がり、上の線が左から引かれる
+  var secs=[].slice.call(document.querySelectorAll('.sec[data-no]'));
+  secs.forEach(function(s){ var l=document.createElement('span'); l.className='fx-line'; l.setAttribute('aria-hidden','true'); s.insertBefore(l,s.firstChild); });
+  // 一覧の項目を順番に出す
+  [].slice.call(document.querySelectorAll('main .rv')).forEach(function(r){
+    if(r.closest('#rows')||r.id==='morph')return;
+    var items=r.querySelectorAll('.biz-item, .fields > li, .pj-row, dl > div, ul > li, .photo');
+    [].slice.call(items,0,14).forEach(function(el,i){ el.classList.add('st'); el.style.transitionDelay=(120+i*70)+'ms'; });
+  });
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); so.unobserve(e.target); } }); },{threshold:.15});
+    secs.forEach(function(s){ so.observe(s); });
+  } else secs.forEach(function(s){ s.classList.add('in'); });
+
+  function arrive(){ if(!root.classList.contains('pt-arrive'))return; try{sessionStorage.removeItem('seed-pt')}catch(e){}
+    pt.querySelector('span').textContent=''; root.classList.remove('pt-arrive'); pt.classList.add('in'); void pt.offsetWidth;
+    pt.classList.add('out'); setTimeout(function(){pt.classList.remove('in','out')},500); }
+  arrive();
+  addEventListener('pageshow',function(e){ if(e.persisted){ pt.classList.remove('in','out'); root.classList.remove('pt-arrive'); } });
+  if(!reduce) document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href]'); if(!a)return;
+    if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||a.target==='_blank'||a.hasAttribute('download'))return;
+    var u=new URL(a.getAttribute('href'),document.baseURI);
+    if(u.origin!==location.origin||!/\.html$|\/$/.test(u.pathname))return;
+    if(u.pathname===location.pathname&&u.search===location.search)return;   // 同じページ内の移動
+    e.preventDefault(); try{sessionStorage.setItem('seed-pt','1')}catch(err){}
+    var seg=u.pathname.replace(/index\.html$/,'').split('/').filter(Boolean), name=(seg.pop()||'').replace('.html','')||'index'; if(name===location.pathname.split('/').filter(Boolean)[0]&&seg.length===0)name='index';
+    pt.querySelector('span').textContent='→ /'+(name==='index'?'':name);
+    pt.classList.remove('out'); pt.classList.add('in'); setTimeout(function(){ location.href=u.href; },330);
+  });
+  // ---- 1. COBOL → React（読み解く → 書き直す を繰り返す） ----
+  var m=document.getElementById('morph'); if(!m)return;
+  var code=m.querySelector('code'), tabs=[].slice.call(m.querySelectorAll('.mtabs button')), file=m.querySelector('.mf'), st=m.querySelector('.mstat');
+  var L=[
+    {file:'billing.cbl', lines:['COMPUTE TAX = PRICE * 0.10.','COMPUTE TOTAL = PRICE + TAX.','IF TOTAL > LIMIT','    PERFORM ALERT-PROC','END-IF.','DISPLAY TOTAL.'],
+     kw:/\b(COMPUTE|IF|PERFORM|END-IF|DISPLAY)\b/g},
+    {file:'Billing.jsx', lines:['const tax = price * 0.10;','const total = price + tax;','if (total > limit) {','    alert();','}','return <Total value={total} />;'],
+     kw:/\b(const|if|return)\b/g}
+  ];
+  var N=6;
+  function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+  function hl(s,k){ return k<0?esc(s):esc(s).replace(L[k].kw,'<span class="k">$1</span>'); }
+  var rows=L[0].lines.slice(), kinds=[0,0,0,0,0,0], mark=-1, cls='', caret=false;
+  function paint(){
+    code.innerHTML=rows.map(function(s,i){
+      return '<span class="ml'+(i===mark?' '+cls:'')+'"><i>'+(i+1)+'</i>'+hl(s,kinds[i])+(caret&&i===N-1?'<b class="mc"></b>':'')+'</span>';
+    }).join('');
+  }
+  function status(t){ if(st) st.innerHTML=t; }
+  var cur=0, busy=false, auto=true, timer=null, seen=false;
+  paint(); status('<span class="mono">open&nbsp;&nbsp;&nbsp;'+L[0].file+'</span>');
+  function wait(ms){ return new Promise(function(r){ setTimeout(r,ms); }); }
+  function dec(i,target){ return new Promise(function(r){ decode(function(s){ rows[i]=s; kinds[i]=-1; paint(); }, target, 380, r); }); }
+  async function run(k){
+    if(busy||k===cur)return; busy=true; caret=false;
+    tabs.forEach(function(b,i){b.classList.toggle('on',i===k)});
+    if(reduce){ rows=L[k].lines.slice(); kinds=kinds.map(function(){return k}); cur=k; file.textContent=L[k].file; paint(); busy=false; return; }
+    // 読み解く：行を上から順になぞる
+    for(var i=0;i<N;i++){ mark=i; cls='read'; status('<span class="mono">read&nbsp;&nbsp;&nbsp;'+L[cur].file+'　'+(i+1)+' / '+N+'</span>'); paint(); await wait(230); }
+    mark=-1; paint(); await wait(200);
+    // 書き直す
+    file.textContent=L[k].file;
+    for(var j=0;j<N;j++){ mark=j; cls='write'; status('<span class="mono">write&nbsp;&nbsp;'+L[k].file+'　'+(j+1)+' / '+N+'</span>'); await dec(j,L[k].lines[j]); kinds[j]=k; paint(); }
+    mark=-1; caret=true; cur=k; paint();
+    status('<span class="ok">✓</span><span class="mono">'+L[1-k].file+' → '+L[k].file+'　'+N+' lines</span>');
+    busy=false;
+  }
+  function loop(){ clearTimeout(timer); if(!auto||!seen)return; timer=setTimeout(async function(){ await run(1-cur); loop(); }, cur===0?900:4200); }
+  tabs.forEach(function(b,i){ b.addEventListener('click',function(){ auto=false; clearTimeout(timer); run(i); }); });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ seen=es[0].isIntersecting; if(seen) loop(); else clearTimeout(timer); },{threshold:.5}).observe(m);
+  }
+})();
+</script>
+</body>
+</html>
